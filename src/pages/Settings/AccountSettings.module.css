@@ -1,0 +1,8 @@
+.wrap{display:flex;flex-direction:column;height:100%}
+.header{padding:16px 24px;border-bottom:1px solid #eee;color:#374151;font-weight:600}
+.card{padding:16px 24px;border-bottom:1px dashed #e5e7eb}
+.row{display:flex;gap:12px;align-items:center}
+.avatar{width:56px;height:56px;border-radius:50%}
+.meta{display:flex;flex-direction:column;gap:4px}
+.meta span{color:#6b7280;font-size:14px}
+.bio{margin:12px 0 0;color:#4b5563;font-size:14px}

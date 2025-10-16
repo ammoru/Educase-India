@@ -1,0 +1,17 @@
+.pageWrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    background: #f8f9fb;
+}
+
+.phoneFrame {
+    width: 390px;
+    height: 90vh;
+    background: #fafbfd;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, .03);
+    overflow: hidden;
+}

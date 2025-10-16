@@ -1,0 +1,49 @@
+.wrap {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.content {
+    margin-top: auto;
+    padding: 24px;
+    text-align: start;
+}
+
+.content h1 {
+    font-size: 28px;
+    line-height: 1.2;
+    margin: 0 0 8px;
+    color: #212121;
+}
+
+.content p {
+    margin: 0 0 16px;
+    color: #6b7280;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.primary,
+.secondary {
+    display: block;
+    text-align: center;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.primary {
+    background: #6a3df0;
+    color: #fff;
+}
+
+.secondary {
+    background: #efe8ff;
+    color: #5b21b6;
+}
